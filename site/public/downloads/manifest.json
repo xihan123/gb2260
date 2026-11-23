@@ -75,20 +75,20 @@
       "bytes": 17321160,
       "description": "完整数据包，含 SQLite 与来源版本快照",
       "format": "ZIP",
-      "path": "downloads/gb2260-data-2025-ee6c7ad6.zip",
-      "sha256": "eb743c9f1658c7bf6b71daecbc230454ecf69025bd3c61c30e52ffad184574cf",
-      "title": "gb2260-data-2025-ee6c7ad6.zip"
+      "path": "downloads/gb2260-data-2025-4fd6d380.zip",
+      "sha256": "24058802e679befd0e17a0cf3325b74ec3954b9a0b1ba3c27b9eb8e109fc7e06",
+      "title": "gb2260-data-2025-4fd6d380.zip"
     },
     {
       "bytes": 564,
       "description": "下载文件 SHA256 校验和",
       "format": "TXT",
       "path": "downloads/checksums.txt",
-      "sha256": "138c9afe7cb79b3d331e5ff459e390b77a28895ff1adf5d62d551ee4f5e8ea23",
+      "sha256": "4b829944d08b11457278a259cef14fa098e195a36053685749087ee2614bb2b3",
       "title": "checksums.txt"
     }
   ],
-  "generated_at": "2026-07-13T05:53:46+00:00",
+  "generated_at": "2026-11-23T11:05:35+00:00",
   "latest_year": 2025,
   "sources": [
     {
@@ -100,5 +100,5 @@
       "url": "https://github.com/yescallop/areacodes"
     }
   ],
-  "version": "gb2260-data-2025-ee6c7ad6"
+  "version": "gb2260-data-2025-4fd6d380"
 }
